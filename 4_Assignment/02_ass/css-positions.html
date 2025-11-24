@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css-position</title>
+    <style>
+        div {
+            border: 1px solid red;
+            width: 200px;
+            height: 20px;
+            text-align: center;
+            color: rgb(244, 241, 241);
+            padding: 20px;
+            position: fixed;
+            background-color: rgb(206, 79, 79);
+            z-index: 10;
+            margin: 15px;
+            font-size: medium;
+        }
+
+        /* The <b> tag is styled separately, not nested inside div */
+        b {
+            font-weight: normal;
+            border: 1px dotted;
+            padding: 1px;
+        }
+
+        p {
+            position: relative;
+            padding-left: 100px;
+            margin-top: 150px; /* So that text doesn’t hide behind the fixed div */
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <section>
+            <div>
+                This div has <b>position: fixed;</b>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section>
+            <p>
+                The <b>fixed</b> position in CSS means that the element stays in the same place even when you scroll the page.
+                It does not move with the rest of the content. This is often used for navigation bars, headers, or floating
+                buttons that should remain visible all the time. <br><br>
+                Scroll down this page to see how the red box at the top stays in the same place, while this text moves. <br><br>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed hendrerit nisi vel magna bibendum, sit amet
+                tincidunt leo suscipit. Donec non libero nec nisl suscipit dapibus. Suspendisse potenti. Donec sed odio nec
+                ipsum vestibulum accumsan. Sed non eros vel odio tincidunt tristique. Cras in mauris vel sem pretium
+                efficitur. <br><br>
+                More text to make the page scrollable: <br><br>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer eu neque sit amet metus aliquet malesuada.
+                Sed vel libero id nulla commodo porttitor. Proin non ligula elit. Donec viverra, mi a volutpat placerat,
+                ligula velit egestas felis, a posuere enim nunc ut elit. Nullam nec enim a magna fermentum porta. Cras
+                facilisis, nisl id varius efficitur, justo erat ultricies est, vitae hendrerit felis ex eget elit. <br><br>
+                Keep scrolling to see the fixed box stay in place...
+            </p>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media_Query</title>
+    <style>
+        body {
+            width: 620px;
+            height: 620px;
+        }
+
+        #image {
+            width: 700px;
+            height: 650px;
+        }
+
+        #image img {
+            width: 100%;
+            height: auto;
+        }
+
+        @media screen and (max-width:700px) {
+            #image > img {
+                content: url("IMG/img2.jpg"); 
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="image">
+        <img src="IMG/img1.jpeg" alt="img">
+    </div>
+</body>
+</html>
